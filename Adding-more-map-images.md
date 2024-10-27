@@ -4,6 +4,9 @@
 
 After loading in to the map, run the command `cl_leveloverview 1`, this will give you an isometric top down view. Increase the number until you can just about see the entire map.
 
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/cl_leveloverview%201.webp" width="600"/>
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/cl_leveloverview%209.webp" width="600"/>
+
 Use the command `setpos 0 0` to set your position to the center of the map. If the map is not centered, adjust the values until it is. Write these values down to make your life easier in the future.
 
 Turn noclip on and create binds for the commands `+moveup` and `+movedown`, to move vertically up and down. This allows you to get different layers for maps that have verticality. You are unlikely to get the whole layer in one clean screenshot, so you'll have to edit together multiple images.
