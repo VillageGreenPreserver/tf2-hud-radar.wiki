@@ -4,8 +4,8 @@
 
 After loading in to the map, run the command `cl_leveloverview 1`, this will give you an isometric top down view. Increase the number until you can just about see the entire map.
 
-<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/cl_leveloverview%201.webp" width="600"/>
-<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/cl_leveloverview%209.webp" width="600"/>
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/cl_leveloverview%201.webp" width="400"/>
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/cl_leveloverview%209.webp" width="400"/>
 
 Use the command `setpos 0 0` to set your position to the center of the map. If the map is not centered, adjust the values until it is. Write these values down to make your life easier in the future.
 
