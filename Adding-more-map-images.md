@@ -14,8 +14,8 @@ Use the command `setpos 0 0` to set your position to the center of the map. If t
 
 Turn noclip on and create binds for the commands `+moveup` and `+movedown`, to move vertically up and down. This allows you to get different layers for maps that have verticality. You are unlikely to get the whole layer in one clean screenshot, so you'll have to edit together multiple images.
 
-<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/layer%200.webp" width="400"/>
-<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/layer%201.webp" width="400"/>
-<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/layer%202.webp" width="400"/>
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/layer%200.webp" width="300"/>
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/layer%201.webp" width="300"/>
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/layer%202.webp" width="300"/>
 
 Make sure to take the screenshots at high quality graphics settings and to run the commands `cl_drawhud 0`, `glow_outline_effect_enable 0` and `mat_hdr_level 0`. These turn off the hud and the outlines around objectives and lessen the amount of green leakage on maps that have green backgrounds.
