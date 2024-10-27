@@ -1,0 +1,11 @@
+# Making the VTF
+
+## Screenshots
+
+After loading in to the map, run the command `cl_leveloverview 1`, this will give you an isometric top down view. Increase the number until you can just about see the entire map.
+
+Use the command `setpos 0 0` to set your position to the center of the map. If the map is not centered, adjust the values until it is. Write these values down to make your life easier in the future.
+
+Turn noclip on and create binds for the commands `+moveup` and `+movedown`, to move vertically up and down. This allows you to get different layers for maps that have verticality. You are unlikely to get the whole layer in one clean screenshot, so you'll have to edit together multiple images.
+
+Make sure to take the screenshots at high quality graphics settings and to run the commands `cl_drawhud 0`, `glow_outline_effect_enable 0` and `mat_hdr_level 0`. These turn off the hud and the outlines around objectives and lessen the amount of green leakage on maps that have green backgrounds.
