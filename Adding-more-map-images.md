@@ -26,14 +26,14 @@ Make sure to take the screenshots at high quality graphics settings and to run t
 
 You need an image editing software that supports layers and preferably a [plugin](https://nemstools.github.io/pages/Miscellaneous-PDN_VTF_Plug-In.html) that allows you to export the layers straight to an animated vtf.
 
-Crop the images to a square or a rectangle with a 2:1 aspect ratio. Select a shape that utilizes the space efficiently to cut down on file size. Make sure that the center of the image doesn't move, or the image will be misaligned.
+Crop the images to a square or a rectangle with a 2:1 aspect ratio. Select a shape that utilizes the space efficiently to cut down on file size. Make sure that the center of the image doesn't move after cropping, else the image will be misaligned.
+
+Resize the images so the width and height are a power of two, ie. 512, 1024, 2048 etc.
 
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/size%201024%201024.webp" height="300"/>
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/size%20512%201024.webp" height="300"/>
 
-Resize the images so the width and height are a power of two, ie. 512, 1024, 2048 etc.
-
-The layers are most likely going to have to be a composite of multiple screenshots, I like to start with the bottom layer and go up from there. Combine the lowest point of each part of the map to your first layer. My method is to add the screenshot I want to a layer below my current one and erase the area I want to add.
+The layers are most likely going to have to be a composite of multiple screenshots, I like to start with the bottom layer and go up from there. Combine the lowest point of each part of the map to your first layer. My method is to add a screenshot to a layer below my current one and erase the area I want to add.
 
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/layer%20painting.webp" height="300"/>
 
@@ -46,6 +46,14 @@ Add a 1 pixel black border around the images, this will make the background blac
 
 ### VTF Settings
 
-Use the DXT1 format to cut down on file size and make the different layers into frames of an animated vtf. Set the `Clamp S`and `Clamp T` flags to stop the image repeating when the radar goes past the edge of the image.
+Use the DXT1 format to cut down on file size and make the different layers into frames of an animated vtf. Set the `Clamp S` and `Clamp T` flags to stop the image repeating when the radar goes past the edge of the image.
 
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/vtf%20settings.webp" height="300"/>
+
+Give the vtf the same name as the map file and place it in materials/vgui/replay/thumbnails/radar/maps
+
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/file%20path.webp" height="200"/>
+
+## Making the VMT
+
+## Preload
