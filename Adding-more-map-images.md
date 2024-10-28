@@ -36,3 +36,14 @@ The layers are most likely going to have to be a composite of multiple screensho
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/layer%20painting.webp" height="300"/>
 
 I recommend only doing the first layer, then carrying on with the rest of the guide, then coming back to finish all the other layers.
+
+Add a 1 pixel black border around the images, this will make the background black when the radar goes past the edge of the image.
+
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/border%201.webp" height="300"/>
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/border%202.webp" height="300"/>
+
+## VTF Settings
+
+Use the DXT1 format to cut down on file size and make the different layers into frames of an animated vtf. Set the `Clamp S`and `Clamp T` flags to stop the image repeating when the radar goes past the edge of the image.
+
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/vtf%20settings.webp" height="300"/>
