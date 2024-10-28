@@ -22,10 +22,17 @@ Make sure to take the screenshots at high quality graphics settings and to run t
 
 ## Editing
 
+You need an image editing software that supports layers and preferably a [plugin](https://nemstools.github.io/pages/Miscellaneous-PDN_VTF_Plug-In.html) that allows you to export the layers straight to an animated vtf.
+
 Crop the images to a square or a rectangle with a 2:1 aspect ratio. Select a shape that utilizes the space efficiently to cut down on file size. Make sure that the center of the image doesn't move, or the image will be misaligned.
 
-<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/size%201024%201024.webp" width="400"/>
-<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/size%20512%201024.webp" width="400"/>
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/size%201024%201024.webp" height="300"/>
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/size%20512%201024.webp" height="300"/>
 
 Resize the images so the width and height are a power of two, ie. 512, 1024, 2048 etc.
 
+The layers are most likely going to have to be a composite of multiple screenshots, I like to start with the bottom layer and go up from there. Combine the lowest point of each part of the map to your first layer. My method is to add the screenshot I want to a layer below my current one and erase the area I want to add.
+
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/layer%20painting.webp" height="300"/>
+
+I recommend only doing the first layer, then carrying on with the rest of the guide, then coming back to finish all the other layers.
