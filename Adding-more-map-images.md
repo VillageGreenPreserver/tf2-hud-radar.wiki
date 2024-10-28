@@ -1,8 +1,8 @@
 If you wish to help out with this project, you can contribute more map images. The priority is to get all the maps in the "Core Game Modes" section of casual matchmaking done first.
 
-# Making the VTF
+## Making the VTF
 
-## Screenshots
+### Screenshots
 
 After loading in to the map, run the command `cl_leveloverview 1`, this will give you an isometric top down view. Increase the number until you can just about see the entire map.
 
@@ -22,7 +22,7 @@ Turn noclip on and create binds for the commands `+moveup` and `+movedown`, to m
 
 Make sure to take the screenshots at high quality graphics settings and to run the commands `cl_drawhud 0`, `glow_outline_effect_enable 0` and `mat_hdr_level 0`. These turn off the hud and the outlines around objectives and lessen the amount of green leakage on maps that have green backgrounds.
 
-## Editing
+### Editing
 
 You need an image editing software that supports layers and preferably a [plugin](https://nemstools.github.io/pages/Miscellaneous-PDN_VTF_Plug-In.html) that allows you to export the layers straight to an animated vtf.
 
@@ -44,7 +44,7 @@ Add a 1 pixel black border around the images, this will make the background blac
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/border%201.webp" height="300"/>
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/border%202.webp" height="300"/>
 
-## VTF Settings
+### VTF Settings
 
 Use the DXT1 format to cut down on file size and make the different layers into frames of an animated vtf. Set the `Clamp S`and `Clamp T` flags to stop the image repeating when the radar goes past the edge of the image.
 
