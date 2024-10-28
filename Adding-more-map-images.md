@@ -19,3 +19,13 @@ Turn noclip on and create binds for the commands `+moveup` and `+movedown`, to m
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/layer%202.webp" width="300"/>
 
 Make sure to take the screenshots at high quality graphics settings and to run the commands `cl_drawhud 0`, `glow_outline_effect_enable 0` and `mat_hdr_level 0`. These turn off the hud and the outlines around objectives and lessen the amount of green leakage on maps that have green backgrounds.
+
+## Editing
+
+Crop the images to a square or a rectangle with a 2:1 aspect ratio. Select a shape that utilizes the space efficiently to cut down on file size. Make sure that the center of the image doesn't move, or the image will be misaligned.
+
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/size%201024%201024.webp" width="400"/>
+<img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/size%20512%201024.webp" width="400"/>
+
+Resize the images so the width and height are a power of two, ie. 512, 1024, 2048 etc.
+
