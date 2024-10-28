@@ -1,3 +1,5 @@
+If you wish to help out with this project, you can contribute more map images. The priority is to get all the maps in the "Core Game Modes" section of casual matchmaking done first.
+
 # Making the VTF
 
 ## Screenshots
