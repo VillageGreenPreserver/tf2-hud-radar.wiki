@@ -4,7 +4,7 @@ If you wish to help out with this project, you can contribute more map images. T
 
 ### Screenshots
 
-After loading in to the map, run the command `cl_leveloverview 1`, this will give you an isometric top down view. Increase the number until you can just about see the entire map.
+After loading into the map, run the command `cl_leveloverview 1`, this will give you an isometric top down view. Increase the number until you can just about see the entire map.
 
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/cl_leveloverview%201.webp" width="400"/>
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/cl_leveloverview%209.webp" width="400"/>
@@ -56,4 +56,16 @@ Give the vtf the same name as the map file and place it in materials/vgui/replay
 
 ## Making the VMT
 
-## Preload
+Create a copy of one of the existing vmts in materials/overview and give it the same name as the map file. Change the path in $basetexture to the vtf you created.
+
+Set the offset of the image, this will align the center of the image to the spot the screenshots were taken at. These will be the values of setpos that I told you to write down. The values need to be inverted, so if you took your screenshots at `setpos 6000 -200` the values will be `$offsetX -6000` and `$offsetY 200`
+
+Rotate the image with `$rotate`. For consistency rotate the image so that the BLU team is on the left side.
+
+Change the image size with `$scale`. If the image is a rectangle then the values need to be 2:1, eg. `$scale [0.2 0.4]`
+
+To make the distances line up, adjust the align values. If you're moving too far you need to increase the value. If you're not moving enough then decrease. You can check this by finding a corner in the map as far away from the center as possible. If the image is a rectangle then the values need to be 2:1, eg. `$alignX 6000` `$alignY 3000`
+
+To add layers set the value of `$layer1`. You can check the zpos at which you want the layer to change with `cl_showpos 1`, its the 3rd value in the position section. You can have up to 5 layers in total by default, but you can add more in `materials/vgui/replay/thumbnails/radar/radar_base.vmt`
+
+Add an entry for the map in `resource/ui/mainmenuoverride_radarpreload.res`, this makes the radar work in casual.
