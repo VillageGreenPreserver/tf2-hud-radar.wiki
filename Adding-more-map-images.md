@@ -76,7 +76,7 @@ To make the distances line up, adjust the align values. If you're moving too far
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/align%201.webp" height="300"/>
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/align%202.webp" height="300"/>
 
-To add layers set the value of `$layer1`. You can check the zpos at which the layer should change with `cl_showpos 1`. You can have up to 5 layers in total by default, but you can add more in `materials/vgui/replay/thumbnails/radar/radar_base.vmt`
+To add layers set the value of `$layer1`. You can check the zpos at which the layer should change with `cl_showpos 1`. Set unused layers to 9999 or higher if the map is extremely high. You can have up to 5 layers in total by default, but you can add more in `materials/vgui/replay/thumbnails/radar/radar_base.vmt`
 
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/layer.webp" height="150"/>
 <img src="https://github.com/VillageGreenPreserver/radar-wiki-images/blob/main/showpos.webp" height="150"/>
